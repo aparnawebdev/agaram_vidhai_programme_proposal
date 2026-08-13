@@ -2,44 +2,43 @@
 import { useState } from "react";
 import "./style.css";
 
-function Home() {
-  const stats = [
-    { icon: "⚙️", count: "2067", title: "Engineering" },
-    { icon: "🧪", count: "1773", title: "Science" },
-    { icon: "🎨", count: "1266", title: "Arts" },
-    { icon: "❤️", count: "122", title: "Medical" },
-    { icon: "🏥", count: "622", title: "Paramedical" },
-    { icon: "🎓", count: "471", title: "Diploma" },
-    { icon: "📖", count: "18", title: "Skill Courses" },
-  ];
+const stats = [
+  { icon: "⚙️", count: "2067", title: "Engineering" },
+  { icon: "🧪", count: "1773", title: "Science" },
+  { icon: "🎨", count: "1266", title: "Arts" },
+  { icon: "❤️", count: "122", title: "Medical" },
+  { icon: "🏥", count: "622", title: "Paramedical" },
+  { icon: "🎓", count: "471", title: "Diploma" },
+  { icon: "📖", count: "18", title: "Skill Courses" },
+];
 
-  const milestones = [
-    {
-      year: "2010",
-      title: "Vidhai Initiated",
-      color: "yellow",
-    },
-    {
-      year: "2015",
-      title: "Thai Program Launched",
-      color: "green",
-    },
-    {
-      year: "2020",
-      title: "COVID-19 Relief Support",
-      color: "green",
-    },
-    {
-      year: "2022",
-      title: "ANPF Fellowship Launched",
-      color: "yellow",
-    },
-    {
-      year: "2025",
-      title: "Ennuvathu Uyairvu 15th Year Celebration",
-      color: "yellow",
-    },
-  ];
+const milestones = [
+  {
+    year: "2010",
+    title: "Vidhai Initiated",
+    color: "yellow",
+  },
+  {
+    year: "2015",
+    title: "Thai Program Launched",
+    color: "green",
+  },
+  {
+    year: "2020",
+    title: "COVID-19 Relief Support",
+    color: "green",
+  },
+  {
+    year: "2022",
+    title: "ANPF Fellowship Launched",
+    color: "yellow",
+  },
+  {
+    year: "2025",
+    title: "Ennuvathu Uyairvu 15th Year Celebration",
+    color: "yellow",
+  },
+];
 
 const stories = [
   {
@@ -76,22 +75,6 @@ const stories = [
   },
 ];
 
-const [current, setCurrent] = useState(0);
-
-const nextSlide = () => {
-  setCurrent((prev) =>
-    prev + 2 >= stories.length ? 0 : prev + 2
-  );
-};
-
-const prevSlide = () => {
-  setCurrent((prev) =>
-    prev - 2 < 0 ? stories.length - 2 : prev - 2
-  );
-};
-
-const visibleStories = stories.slice(current, current + 2);
-
 const supportCards = [
   {
     amount: "₹60,000",
@@ -124,6 +107,23 @@ const supportCards = [
     footer: "Monthly Support",
   },
 ];
+
+function Home() {
+  const [current, setCurrent] = useState(0);
+
+  const nextSlide = () => {
+    setCurrent((prev) =>
+      prev + 2 >= stories.length ? 0 : prev + 2
+    );
+  };
+
+  const prevSlide = () => {
+    setCurrent((prev) =>
+      prev - 2 < 0 ? stories.length - 2 : prev - 2
+    );
+  };
+
+  const visibleStories = stories.slice(current, current + 2);
 
   return (
     <>
@@ -457,5 +457,3 @@ const supportCards = [
 }
 
 export default Home;
-  
-
