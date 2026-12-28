@@ -43,35 +43,35 @@ const milestones = [
 const stories = [
   {
     id: 1,
-    name: "Dr. Krishnaveni",
-    batch: "Vidhai Batch – 2011",
-    image: "https://randomuser.me/api/portraits/women/44.jpg",
+    name: "Ramu R",
+    batch: "Vidhai Batch – 2014",
+    image: "/assets/images/alumini/ramu-2014.jpg",
     description:
-      "Overcame many challenges to become a Major. Dr. Krishnaveni, a medical officer in the Indian Army.",
+      "Overcame many challenges and currently working as a Senior Associate at Hewlett Packard Enterprise (HPE)",
   },
   {
     id: 2,
-    name: "Kumaravel A",
+    name: "Naveenkumar",
     batch: "Vidhai Batch – 2011",
-    image: "https://randomuser.me/api/portraits/men/32.jpg",
+    image: "/assets/images/alumini/naveenkumar-2011.jpg",
     description:
-      "First graduate in his family. Now working as a Fourth Engineer at Anglo-Eastern Ship Management.",
+      "First graduate in his family and currently working as a Senior UI/UX Designer.",
   },
   {
     id: 3,
-    name: "Priya",
+    name: "Manojkumar V",
     batch: "Vidhai Batch – 2015",
-    image: "https://randomuser.me/api/portraits/women/55.jpg",
+    image: "/assets/images/alumini/manojkumar-2015.jpg",
     description:
-      "Software Engineer helping students build successful careers.",
+      "He is from Bommayagoundanpatti in Theni district and currently working as a Design Engineer at Ford Motor Company.",
   },
   {
     id: 4,
-    name: "Ramesh",
-    batch: "Vidhai Batch – 2013",
-    image: "https://randomuser.me/api/portraits/men/50.jpg",
+    name: "Usha R",
+    batch: "Vidhai Batch – 2011",
+    image: "/assets/images/alumini/usha-2011.jpg",
     description:
-      "Leading an engineering team in a multinational company.",
+      "She is from - Koovathur, Ariyalur district; earned four degrees and became the first graduate in her family.",
   },
 ];
 
@@ -417,7 +417,7 @@ function Home() {
 
     <div className="right-side">
       <img
-        src="/images/tamilnadu-map.png"
+        src="/assets/images/tamilnadu.png"
         alt="Tamil Nadu Map"
         className="map-image"
       />
